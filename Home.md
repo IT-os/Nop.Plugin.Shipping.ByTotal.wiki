@@ -1,5 +1,6 @@
 [Licensed under GNU General Public License version 2 (GPLv2)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
-
+   
+   
 
 **Install Plugin**:
 1. Download the plugin version that is compatible with your version of nopCommerce
@@ -27,7 +28,7 @@ Plugin Version | Supported nopCommerce Version | Upgrade Script
  1.10 | 2.70, 2.80 |   
  1.09 | 2.70 |   
  1.08 | 2.65 |   
- 1.07 | 2.60 (version 1.07 has been updated with the state/province and zip code filtering as implemented in Shipping.ByWeight) | [url:1.05_1.07_upgrade.sql|https://nopshippingbytotal.codeplex.com/downloads/get/433534]  
+ 1.07 | 2.60 (version 1.07 has been updated with the state/province and zip code filtering as implemented in Shipping.ByWeight) | [1.05_1.07_upgrade.sql]  
  1.06 | 2.60 (version 1.06 is the same as v1.05, updated to work on nopCommerce 2.60) |   
  1.05 | 2.50 |   
  1.04 | 2.40 |   
