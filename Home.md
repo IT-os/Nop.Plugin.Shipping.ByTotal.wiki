@@ -12,6 +12,7 @@
 ---
 Plugin Version | Supported nopCommerce Version | Upgrade Script
 ------------ | ------------- | -------------
+ 1.25 | 4.10 |   
  1.24 | 4.00 |   
  1.23 | 3.90 |   
  1.22 | 3.80 |   
